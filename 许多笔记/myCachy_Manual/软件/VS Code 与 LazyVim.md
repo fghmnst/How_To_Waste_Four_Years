@@ -1,9 +1,8 @@
 ---
 date: 2026-11-17
-updated: 2026-11-20 21:39
+updated: 2026-12-17 21:42
 tags: [cachyos, 软件, vscode, neovim, lazyvim, lazygit]
 status: 部分解决
-session: ses_e17fef263ffeDsCWSOFaG7ynjn, ses_e15d2d0b5ffesLORudauIRht8f, ses_e1372749cffekBKxDFYSRns9aG, ses_e1096df28ffenL0Z0fWGF0SGd3, ses_e1063bad7ffe0h4J2gHxmqPVmV, ses_e0edde132ffeGsKavBUe9QUPMy, ses_e06d914dcffeyTYFpVdLZhyUOg
 ---
 
 # VS Code 与 LazyVim
@@ -345,6 +344,19 @@ return {
   - `<leader>us` 只是当前窗口的临时开关（Snacks toggle 用 `local` scope）；想对单个文件开拼写就用它或 `:setlocal spell`。
   - `options.lua` 的 `spelllang = { "en", "cjk" }` 现在是无作用兜底，留着无妨。
 - **回滚**：删掉 `lua/config/autocmds.lua` 里的 `user_no_spell` 段；或恢复 `autocmds.lua.bak.2026-11-20-2138`。
+
+### 文件树/文件搜索显示隐藏文件（.gitignore）（2026-12-17）
+
+- **现象**：snacks 的 explorer 与文件搜索默认过滤 `.` 开头文件，`.gitignore`、`.latexmkrc` 看不到（此前 2026-12-03 已设 explorer `ignored = true` 显示被 gitignore 的条目，但 hidden 仍过滤）。
+- **改动**：`~/.config/nvim/lua/plugins/snacks.lua` 的 `picker.sources`：
+  - `explorer`：`hidden = true`、`ignored = true`（文件树显示 `.gitignore` 等隐藏文件，仍显示被 gitignore 的条目）。
+  - `files`：`hidden = true`（`<leader><space>` / `<leader>ff` 文件搜索也能搜到隐藏文件；`ignored` 保持 `false`，`build/` 等被 gitignore 的条目不出现；`.git` 目录仍由 fd/rg 默认参数排除）。
+- **验证（2026-12-17 实测）**：
+  - headless 读 snacks 合并后配置：`explorer hidden=true ignored=true`，`files hidden=true ignored=false`。
+  - 在示例项目的 `latex/` 下按 files 源参数跑 `fd --type f --type l --color never -E .git --hidden`，输出含 `.gitignore`、`.latexmkrc`。
+  - headless 打开 `.gitignore` → `filetype=gitignore`（原生识别，无需额外插件）。
+- **坑**：snacks 配置启动时加载，**改完要完全退出并重开 nvim**；文件搜索里会多出其他 dotfiles，如只想文件树显示可把 `files.hidden` 去掉。
+- **回滚**：恢复 `~/.config/nvim/lua/plugins/snacks.lua.bak.2026-12-17-2132`。
 
 ## 五、nvim 能代替 VS Code 吗？
 

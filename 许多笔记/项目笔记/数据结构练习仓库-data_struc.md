@@ -38,7 +38,6 @@ c_exercises/data_struc/
     │   ├── LL_test.c
     │   ├── LL_test_malloc_ver.c
     │   ├── LL_test_malloc_easymerge_ver.c
-    │   ├── mergeLL.c
     │   └── PTA_mergeTwoLists.c
     └── output/                # 编译产物，已忽略
 ```
@@ -57,7 +56,6 @@ c_exercises/data_struc/
 | `03-linkedlist/LL_test.c` | 最小链表：3 个结点手工串联 | 可运行，输出 `3 / 4 / 5` |
 | `03-linkedlist/LL_test_malloc_ver.c` | 同上，结点改用 `malloc` 申请、用完 `free` | 可运行 |
 | `03-linkedlist/LL_test_malloc_easymerge_ver.c` | 两条链表首尾相接（最朴素的「合并」，不排序） | 可运行 |
-| `03-linkedlist/mergeLL.c` | 带头结点的归并：`Read` / `Merge` / `Print` | 可运行 |
 | `03-linkedlist/PTA_mergeTwoLists.c` | PTA 02-线性结构1 两个有序链表合并（本地可跑版） | 样例 + 3 组边界通过；待交 PTA |
 
 > [!note] 命名与分组
