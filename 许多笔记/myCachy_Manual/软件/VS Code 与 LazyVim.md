@@ -100,7 +100,7 @@ hyprctl clients
 printf '%s\n' '--password-store=gnome-libsecret' > ~/.config/code-flags.conf
 ```
 
-完全退出后重启，密钥环里会出现 `Chromium Safe Storage`（`application=Code`）。不要点“使用较弱的加密”。细节与验证见 [[系统/OS keyring 与 Hyprland]]。
+完全退出后重启，密钥环里会出现 `Chromium Safe Storage`（`application=Code`）。不要点“使用较弱的加密”。细节与验证见 [OS keyring 与 Hyprland](../系统/OS%20keyring%20与%20Hyprland.md)。
 
 ## 二、lazygit
 
@@ -402,10 +402,10 @@ vim.api.nvim_create_autocmd("InsertLeave", {
 
 ## 相关
 
-- [[00 索引]]
-- [[日志/2026-11-17]]
-- [[日志/2026-11-18]]
-- [[软件/Obsidian]]
-- [[软件/Chrome 与 Wayland]]
-- [[软件/Nvim 常用操作]]
+- [00 索引](../00%20索引.md)
+- [2026-11-17](../日志/2026-11-17.md)
+- [2026-11-18](../日志/2026-11-18.md)
+- [Obsidian](Obsidian.md)
+- [Chrome 与 Wayland](Chrome%20与%20Wayland.md)
+- [Nvim 常用操作](Nvim%20常用操作.md)
 - session：`ses_e17fef263ffeDsCWSOFaG7ynjn`（2026-11-17 13:35–13:42）、`ses_e15d2d0b5ffesLORudauIRht8f`（2026-11-17 23:43）、`ses_e1372749cffekBKxDFYSRns9aG`（2026-11-18 10:55 起：LazyVim/lazygit 实装与配置补齐）、`ses_e0edde132ffeGsKavBUe9QUPMy`（2026-11-19 08:15：诊断显示时机/noice 进度）

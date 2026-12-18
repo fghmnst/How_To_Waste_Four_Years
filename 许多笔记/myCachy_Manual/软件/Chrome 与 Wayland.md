@@ -13,9 +13,9 @@ session: ses_e15d2d0b5ffesLORudauIRht8f, ses_e108cb036ffe0HwuSdbh7sO38u, ses_e10
 >
 > 2026-11-19 00:16 已**首次启动**：`~/.config/google-chrome` 已生成，`~/.config/chrome-flags.conf` 已建但为 **0 字节**。Wayland/2x 缩放/fcitx5 中文输入仍未逐项实测。
 >
-> 同日晚补：Chrome 直连 Google 被墙的原因已查明——**它不采用 gsettings 的系统代理**，也不是终端代理变量能覆盖的；开 TUN 后正常。`chrome-flags.conf` 保持为空，不写代理参数。详见 [[网络/Chrome 不走代理与 TUN]]。
+> 同日晚补：Chrome 直连 Google 被墙的原因已查明——**它不采用 gsettings 的系统代理**，也不是终端代理变量能覆盖的；开 TUN 后正常。`chrome-flags.conf` 保持为空，不写代理参数。详见 [Chrome 不走代理与 TUN](../网络/Chrome%20不走代理与%20TUN.md)。
 >
-> 2026-11-24 22:04 升级到 **158.0.8127.88-1**。本次升级第一次失败，原因是 Clash TUN 把 `dl.google.com` 劫持进代理，152 MB 下载在 TLS 握手阶段被断；**关 TUN 后直连国内边缘（约 28 MB/s）一次成功**。详见 [[网络/TUN 模式导致 dl.google.com 下载失败]]。
+> 2026-11-24 22:04 升级到 **158.0.8127.88-1**。本次升级第一次失败，原因是 Clash TUN 把 `dl.google.com` 劫持进代理，152 MB 下载在 TLS 握手阶段被断；**关 TUN 后直连国内边缘（约 28 MB/s）一次成功**。详见 [TUN 模式导致 dl.google.com 下载失败](../网络/TUN%20模式导致%20dl.google.com%20下载失败.md)。
 
 ## 为什么选这个
 
@@ -127,7 +127,7 @@ AUR 的启动脚本会读 `~/.config/chrome-flags.conf`（已核对 `/usr/bin/go
 - 如果以后关掉 TUN，二选一：
   1. `~/.config/chrome-flags.conf` 写一行 `--proxy-server=http://127.0.0.1:7897`（wrapper 会读，**不要加引号**），完全退出 Chrome 再开；
   2. 把代理变量写进 `~/.config/uwsm/env`，重新登录。
-- 排查细节（`ss` 判据、headless 对照实验）见 [[网络/Chrome 不走代理与 TUN]]。
+- 排查细节（`ss` 判据、headless 对照实验）见 [Chrome 不走代理与 TUN](../网络/Chrome%20不走代理与%20TUN.md)。
 
 ## 安全相关
 
@@ -141,15 +141,15 @@ AUR 的启动脚本会读 `~/.config/chrome-flags.conf`（已核对 `/usr/bin/go
 - 及时更新：Chrome 走 AUR，`paru -Syu` 才更新；至少每周一次全系统更新。
 - 下载目录里的 `.sh`、`.desktop`、`.AppImage` 不要双击执行。
 
-完整威胁模型见 [[系统/安全与账户]]。
+完整威胁模型见 [安全与账户](../系统/安全与账户.md)。
 
 ## 坑
 
-- **下载走 `dl.google.com`**：AUR 构建时 `makepkg` 以你的身份 `curl`（现在没有代理环境变量）。**TUN 开启时这个域名会被 fake-ip 劫持进隧道，152 MB 长连接常在 TLS 握手阶段被断**；直连国内边缘可达 28 MB/s。升级 Chrome 前先 `getent hosts dl.google.com`：出现 `198.18.x.x` 就关 TUN 或给该域名加 `DIRECT` 规则。详见 [[网络/TUN 模式导致 dl.google.com 下载失败]]。
+- **下载走 `dl.google.com`**：AUR 构建时 `makepkg` 以你的身份 `curl`（现在没有代理环境变量）。**TUN 开启时这个域名会被 fake-ip 劫持进隧道，152 MB 长连接常在 TLS 握手阶段被断**；直连国内边缘可达 28 MB/s。升级 Chrome 前先 `getent hosts dl.google.com`：出现 `198.18.x.x` 就关 TUN 或给该域名加 `DIRECT` 规则。详见 [TUN 模式导致 dl.google.com 下载失败](../网络/TUN%20模式导致%20dl.google.com%20下载失败.md)。
 - **不要用 Chromium 代替 Chrome**：账号同步、Widevine、部分企业功能不一样。
 - **不要混装官方 `.deb`/`.rpm`/tar.gz**：更新路径会乱。
 - **已首次启动，但 Wayland/IME 未逐项验收**：`~/.config/google-chrome` 已生成，`chrome-flags.conf` 是空文件；不要以为“已经配好 Wayland”。
-- **OS keyring 探测失败（2026-11-19 确认）**：`Local State` 里 `os_crypt.portal.prev_init_success=False`，Hyprland 下落回弱加密。需要存密码时在 `chrome-flags.conf` 加 `--password-store=gnome-libsecret`；原理与 VS Code 相同，见 [[系统/OS keyring 与 Hyprland]]。
+- **OS keyring 探测失败（2026-11-19 确认）**：`Local State` 里 `os_crypt.portal.prev_init_success=False`，Hyprland 下落回弱加密。需要存密码时在 `chrome-flags.conf` 加 `--password-store=gnome-libsecret`；原理与 VS Code 相同，见 [OS keyring 与 Hyprland](../系统/OS%20keyring%20与%20Hyprland.md)。
 
 ## 验证清单
 
@@ -163,15 +163,15 @@ ls -l ~/.config/chrome-flags.conf 2>/dev/null || echo "no flags file"
 
 ## 相关
 
-- [[00 索引]]
-- [[日志/2026-11-17]]
-- [[日志/2026-11-18]]
-- [[日志/2026-11-19]]
-- [[软件/VS Code 与 LazyVim]]
-- [[网络/代理与 Shelly 新闻]]
-- [[网络/Chrome 不走代理与 TUN]]
-- [[网络/TUN 模式导致 dl.google.com 下载失败]]
-- [[系统/安全与账户]]
-- [[系统/OS keyring 与 Hyprland]]
-- [[日志/2026-11-24]]
+- [00 索引](../00%20索引.md)
+- [2026-11-17](../日志/2026-11-17.md)
+- [2026-11-18](../日志/2026-11-18.md)
+- [2026-11-19](../日志/2026-11-19.md)
+- [VS Code 与 LazyVim](VS%20Code%20与%20LazyVim.md)
+- [代理与 Shelly 新闻](../网络/代理与%20Shelly%20新闻.md)
+- [Chrome 不走代理与 TUN](../网络/Chrome%20不走代理与%20TUN.md)
+- [TUN 模式导致 dl.google.com 下载失败](../网络/TUN%20模式导致%20dl.google.com%20下载失败.md)
+- [安全与账户](../系统/安全与账户.md)
+- [OS keyring 与 Hyprland](../系统/OS%20keyring%20与%20Hyprland.md)
+- [2026-11-24](../日志/2026-11-24.md)
 - session：`ses_e15d2d0b5ffesLORudauIRht8f`（2026-11-17 23:43）、`ses_e108cb036ffe0HwuSdbh7sO38u`（2026-11-19 复核）、`ses_e109a538cffeFu4eY0iVW3DxJu`（代理/TUN）、`ses_e1063bad7ffe0h4J2gHxmqPVmV`（keyring）、`ses_df228b7e2ffeJbzVPj4rsCYi59`（2026-11-24 升级到 158.0.8127.88）

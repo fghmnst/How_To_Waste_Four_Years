@@ -93,7 +93,7 @@ busctl --user get-property org.freedesktop.secrets "$C" \
 
 ## 相关
 
-- [[软件/VS Code 与 LazyVim]]
-- [[软件/Chrome 与 Wayland]]
-- [[系统/安全与账户]]
+- [VS Code 与 LazyVim](../软件/VS%20Code%20与%20LazyVim.md)
+- [Chrome 与 Wayland](../软件/Chrome%20与%20Wayland.md)
+- [安全与账户](安全与账户.md)
 - session：`ses_e1063bad7ffe0h4J2gHxmqPVmV`

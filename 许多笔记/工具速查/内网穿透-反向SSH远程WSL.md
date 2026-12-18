@@ -6,7 +6,7 @@ tags: [指南, ssh, wsl, 工具]
 # 内网穿透-反向SSH远程WSL
 
 > 用途：在外网（校园/移动网络）用 SSH 直连家里电脑的 WSL——无公网 IP、零服务端改动、手工开关。
-> 配套：平板侧的 Termux 基础配置见 [[somezhishi/工具速查/Termux-平板环境搭建清单|Termux 平板环境搭建清单]]。
+> 配套：平板侧的 Termux 基础配置见 [Termux 平板环境搭建清单](Termux-平板环境搭建清单.md)。
 > 状态：2026-10-10 实装并通过端到端验证（隧道：`wsl-revtunnel` 用户级 systemd 服务）。
 
 ## 一、目标与总体架构
@@ -233,4 +233,4 @@ timeout 3 bash -c '</dev/tcp/127.0.0.1/2222' && echo open  # TCP 连通测试
 
 ## 关联
 
-[[somezhishi/somezhishi|somezhishi]] · [[somezhishi/工具速查/Termux-平板环境搭建清单|Termux 平板环境搭建清单]] · [[somezhishi/工具速查/Termux-入门与核心概念|Termux 入门与核心概念]] · [[somezhishi/工具速查/远程访问-内网穿透与虚拟组网|远程访问：内网穿透与虚拟组网]] · [[somezhishi/工具速查/DSHGo-远程连接机制|DSH Go 远程连接机制]]
+[somezhishi](../somezhishi.md) · [Termux 平板环境搭建清单](Termux-平板环境搭建清单.md) · [Termux 入门与核心概念](Termux-入门与核心概念.md) · [远程访问：内网穿透与虚拟组网](远程访问-内网穿透与虚拟组网.md) · [DSH Go 远程连接机制](DSHGo-远程连接机制.md)

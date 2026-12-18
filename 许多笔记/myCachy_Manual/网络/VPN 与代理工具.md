@@ -11,7 +11,7 @@ session: ses_e2011eeb2ffeqh2fo7u4kOVI4e, ses_e17db875effeJ7PZTwOgGmQtia, ses_e10
 > [!success] 结论
 > 当前用的是 **Clash Verge Rev**（`clash-verge-rev-bin 2.5.10-1`），监听 `127.0.0.1:7897`。**2026-11-19 起策略为“默认纯直连，需要时开 TUN”**：`~/.zshenv` 的全局代理变量已删除，TUN 当前关闭，Verge 平时可完全退出（省约 323 MB 内存）。
 >
-> Chrome 曾因“不读 gsettings + 无代理变量 + TUN 关闭”而直连被墙，排查过程见 [[网络/Chrome 不走代理与 TUN]]。
+> Chrome 曾因“不读 gsettings + 无代理变量 + TUN 关闭”而直连被墙，排查过程见 [Chrome 不走代理与 TUN](Chrome%20不走代理与%20TUN.md)。
 >
 > 机场/订阅类首选 Clash Verge Rev；远程组网首选 Tailscale；有 VPS 自建选 WireGuard；公司 SSL VPN 用 OpenConnect；商业 VPN 用 Proton/Mullvad。不要装 NordVPN/ExpressVPN 的 deb。
 
@@ -23,10 +23,10 @@ session: ses_e2011eeb2ffeqh2fo7u4kOVI4e, ses_e17db875effeJ7PZTwOgGmQtia, ses_e10
 | 端口 | `127.0.0.1:7897`（mixed-port） |
 | TUN | **按需手动开关**（当前关闭）；开启时为 `Meta` 198.18.0.1/30；`clash-verge-service` enabled + active（6 MB，TUN 免密靠它） |
 | 系统代理 | **始终关闭**（`gsettings mode=none`）；Verge 在 Hyprland 下写它约等于无效，还会留 dconf 残留 |
-| shell 代理 | **已清空**（`~/.zshenv` 只剩注释，2026-11-19）；默认直连，见 [[网络/关闭 Clash 后终端断网]] |
+| shell 代理 | **已清空**（`~/.zshenv` 只剩注释，2026-11-19）；默认直连，见 [关闭 Clash 后终端断网](关闭%20Clash%20后终端断网.md) |
 | 其他 VPN | `openvpn 2.7.9`、`networkmanager-openvpn 1.12.5` 已装；Tailscale/WireGuard 未装 |
 
-详见 [[网络/代理与 Shelly 新闻]]。
+详见 [代理与 Shelly 新闻](代理与%20Shelly%20新闻.md)。
 
 ## 二、Clash Verge Rev
 
@@ -133,14 +133,14 @@ sudo clash-verge-service-install
 - 没有 polkit 认证代理时，GUI 的 TUN 安装/NetworkManager 修改可能弹不出授权框。
 - Tailscale/WireGuard 需要内核模块和 `resolvconf`；当前内核已有 WireGuard 模块。
 - 代理/机场订阅属于敏感信息，不要写进笔记或提交到公开仓库。
-- 端口/策略变更只改 Verge 侧；不要回退到“全局 env 代理”，原因见 [[网络/关闭 Clash 后终端断网]]。
+- 端口/策略变更只改 Verge 侧；不要回退到“全局 env 代理”，原因见 [关闭 Clash 后终端断网](关闭%20Clash%20后终端断网.md)。
 
 ## 相关
 
-- [[00 索引]]
-- [[网络/代理与 Shelly 新闻]]
-- [[网络/Chrome 不走代理与 TUN]]
-- [[网络/关闭 Clash 后终端断网]]
-- [[日志/2026-11-15]]
-- [[系统/安全与账户]]
+- [00 索引](../00%20索引.md)
+- [代理与 Shelly 新闻](代理与%20Shelly%20新闻.md)
+- [Chrome 不走代理与 TUN](Chrome%20不走代理与%20TUN.md)
+- [关闭 Clash 后终端断网](关闭%20Clash%20后终端断网.md)
+- [2026-11-15](../日志/2026-11-15.md)
+- [安全与账户](../系统/安全与账户.md)
 - session：`ses_e2011eeb2ffeqh2fo7u4kOVI4e`、`ses_e17db875effeJ7PZTwOgGmQtia`、`ses_e109a538cffeFu4eY0iVW3DxJu`

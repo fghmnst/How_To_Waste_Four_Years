@@ -153,16 +153,16 @@ grep ECONNREFUSED ~/.local/share/opencode/log/opencode.log | tail -1
 - **环境是否干净看 `/proc/<pid>/environ`，不要看当前 shell**：干净时守护进程只会有 `NO_PROXY=127.0.0.1,localhost,::1`（opencode 硬编码）；出现 `.cn`、`mirrors` 或任何 `*_proxy=...7897` 就是继承了旧值。
 - **`no_proxy` 的 CIDR 不生效**：opencode/Node 这套实现只认精确 host、`.后缀`、`*.后缀`、`a.b.c.d-e.f.g.h` IP 段；原文件里的 `192.168.0.0/16` 等条目实际无效（curl 认，Node 不认）。
 - **直连状态下 AUR / raw.githubusercontent 会失败**：这不是故障，是“该开 TUN”的信号。`paru` 以普通用户身份走 git/curl，不受 sudo 清环境影响。
-- **但 TUN 也有反例**：`dl.google.com`（AUR 构建 Chrome 的下载源）直连国内边缘约 28 MB/s，TUN 下 fake-ip 会劫持它，152 MB 下载在 TLS 握手阶段被断。遇到大文件失败先 `getent hosts 域名`，`198.18.x.x` 就说明走了 TUN。见 [[网络/TUN 模式导致 dl.google.com 下载失败]]。
+- **但 TUN 也有反例**：`dl.google.com`（AUR 构建 Chrome 的下载源）直连国内边缘约 28 MB/s，TUN 下 fake-ip 会劫持它，152 MB 下载在 TLS 握手阶段被断。遇到大文件失败先 `getent hosts 域名`，`198.18.x.x` 就说明走了 TUN。见 [TUN 模式导致 dl.google.com 下载失败](TUN%20模式导致%20dl.google.com%20下载失败.md)。
 - **不要再开 Verge 的"系统代理"**，也不要给 Chrome 加 `--proxy-server`（`~/.zsh_history` 里曾出现过这条），否则关 Clash 时浏览器会 `ERR_PROXY_CONNECTION_FAILED`。
 - **TUN 与 LAN**：Verge `use_default_bypass: true`，默认排除 `10.0.0.0/8`、`192.168.0.0/16` 等；本机 `10.180.190.0/24` 在内。NAS/打印机异常时先查 TUN 路由排除。
 
 ## 相关
 
-- [[00 索引]]
-- [[网络/Chrome 不走代理与 TUN]]
-- [[网络/VPN 与代理工具]]
-- [[网络/代理与 Shelly 新闻]]
-- [[网络/Git 与 SSH 克隆]]
-- [[网络/TUN 模式导致 dl.google.com 下载失败]]
-- [[日志/2026-11-19]]
+- [00 索引](../00%20索引.md)
+- [Chrome 不走代理与 TUN](Chrome%20不走代理与%20TUN.md)
+- [VPN 与代理工具](VPN%20与代理工具.md)
+- [代理与 Shelly 新闻](代理与%20Shelly%20新闻.md)
+- [Git 与 SSH 克隆](Git%20与%20SSH%20克隆.md)
+- [TUN 模式导致 dl.google.com 下载失败](TUN%20模式导致%20dl.google.com%20下载失败.md)
+- [2026-11-19](../日志/2026-11-19.md)

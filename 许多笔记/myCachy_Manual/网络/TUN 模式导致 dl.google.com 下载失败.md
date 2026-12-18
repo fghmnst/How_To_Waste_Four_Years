@@ -127,12 +127,12 @@ curl -sS -o /dev/null -r 0-10485759 -w '%{speed_download} B/s\n' \
 
 ## 相关
 
-- [[00 索引]]
-- [[网络/Chrome 不走代理与 TUN]]
-- [[网络/关闭 Clash 后终端断网]]
-- [[网络/VPN 与代理工具]]
-- [[网络/Git 与 SSH 克隆]]
-- [[包管理/更新策略与缓存]]
-- [[软件/Chrome 与 Wayland]]
-- [[日志/2026-11-24]]
+- [00 索引](../00%20索引.md)
+- [Chrome 不走代理与 TUN](Chrome%20不走代理与%20TUN.md)
+- [关闭 Clash 后终端断网](关闭%20Clash%20后终端断网.md)
+- [VPN 与代理工具](VPN%20与代理工具.md)
+- [Git 与 SSH 克隆](Git%20与%20SSH%20克隆.md)
+- [更新策略与缓存](../包管理/更新策略与缓存.md)
+- [Chrome 与 Wayland](../软件/Chrome%20与%20Wayland.md)
+- [2026-11-24](../日志/2026-11-24.md)
 - session：`ses_df228b7e2ffeJbzVPj4rsCYi59`

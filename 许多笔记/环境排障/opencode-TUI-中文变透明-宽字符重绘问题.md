@@ -120,6 +120,6 @@ a full repaint.
 
 ## 相关
 
-- [[somezhishi/somezhishi|somezhishi 库索引]]
-- [[somezhishi/工具速查/opencode-TUI-速查表|opencode TUI 速查表]]
-- [[somezhishi/环境排障/opencode-自签证书报错-排查与禁用校验风险|opencode 自签证书报错]]（同日另一问题）
+- [somezhishi 库索引](../somezhishi.md)
+- [opencode TUI 速查表](../工具速查/opencode-TUI-速查表.md)
+- [opencode 自签证书报错](opencode-自签证书报错-排查与禁用校验风险.md)（同日另一问题）

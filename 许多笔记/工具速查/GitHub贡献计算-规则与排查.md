@@ -100,5 +100,5 @@ git push origin main                       # 若开了拦截开关，错邮箱�
 
 ## 关联
 
-- [[somezhishi/somezhishi|somezhishi]]
-- [[somezhishi/环境排障/Hermes-云部署指南-飞书每日推送|Hermes 云部署指南：飞书每日推送]]（日志不 commit/push，云端就读不到——同一原则）
+- [somezhishi](../somezhishi.md)
+- [Hermes 云部署指南：飞书每日推送](../环境排障/Hermes-云部署指南-飞书每日推送.md)（日志不 commit/push，云端就读不到——同一原则）

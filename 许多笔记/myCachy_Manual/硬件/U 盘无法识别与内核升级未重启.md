@@ -125,7 +125,7 @@ journalctl -b -k --no-pager | grep -iE 'uas|usb-storage|Attached SCSI'
 ## 风险与坑
 
 - **不要 `insmod --force` 把新内核的 `usb-storage.ko.zst` 塞进旧内核**。vermagic 与结构体 CRC 都可能不匹配，最坏直接 panic 或静默写坏数据。重启 1 分钟的事，不值得冒险。
-- **不要把 LTS 内核当绕路方案**：`linux-cachyos-lts 6.18.65-1` 的 initramfs 未打 DSDT 补丁，进去电池/触控板/Fn 亮度键立刻失效，而且同样要重启。详见 [[硬件/DSDT 覆盖与触控板电池]]。
+- **不要把 LTS 内核当绕路方案**：`linux-cachyos-lts 6.18.65-1` 的 initramfs 未打 DSDT 补丁，进去电池/触控板/Fn 亮度键立刻失效，而且同样要重启。详见 [DSDT 覆盖与触控板电池](DSDT%20覆盖与触控板电池.md)。
 - **升级后不重启的通用症状**：已加载的模块继续工作，**任何"首次使用才加载"的模块全部失效**（新插 U 盘、新接蓝牙设备、某些 USB 网卡、exFAT/NTFS 盘）。所以"老设备都好、只有新设备不认"几乎就是这个原因。
 - **只有 pkgrel 变的升级最难察觉**（7.3.6-1 → 7.3.6-3）。判断是否该重启看 `uname -r` 与 `/usr/lib/modules/` 目录名是否对齐，别只看版本号。
 - **exFAT 无日志**：必须 `udisksctl unmount` 后再拔。`umount -l`（lazy）不算安全 —— 内核仍会往盘里写缓存，此时拔盘最易坏盘。`sync` 后直接拔同样不安全。
@@ -136,6 +136,6 @@ journalctl -b -k --no-pager | grep -iE 'uas|usb-storage|Attached SCSI'
 
 ## 相关
 
-- 相关笔记：[[硬件/DSDT 覆盖与触控板电池]]、[[包管理/升级后 Noctalia 桌面消失]]、[[包管理/更新策略与缓存]]、[[00 索引]]
-- 日志：[[日志/2026-11-28]]
+- 相关笔记：[DSDT 覆盖与触控板电池](DSDT%20覆盖与触控板电池.md)、[升级后 Noctalia 桌面消失](../包管理/升级后%20Noctalia%20桌面消失.md)、[更新策略与缓存](../包管理/更新策略与缓存.md)、[00 索引](../00%20索引.md)
+- 日志：[2026-11-28](../日志/2026-11-28.md)
 - session：ses_dde4f1abaffeEQWL9v6ofKeFgp

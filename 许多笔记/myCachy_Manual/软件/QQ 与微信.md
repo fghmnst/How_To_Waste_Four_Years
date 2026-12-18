@@ -111,7 +111,7 @@ hyprctl clients -j | jq -r '.[] | select(.class|test("qq|wechat";"i")) | "\(.cla
 
 - **QQ**：AppImage 也是同一个 QQ 二进制 + 自带 Electron；换 AppImage 不会换掉输入法/显示代码，只换启动器、沙盒和默认 flags。
 - **微信**：`wechat-universal-bwrap` 4.1.13.26 的启动脚本在存在 Wayland socket 时优先 `QT_QPA_PLATFORM=wayland`，并根据 `XMODIFIERS` 补 fcitx 环境；官方 AppImage 没有这层 bwrap/IME/字体包装，中文输入和缩放反而可能更差。
-- **Obsidian 是例外**：仓库版用系统 `electron43`，AppImage 自带上游 Electron，运行时真的不同；Obsidian 遇到 Electron 构建 bug 时，AppImage 是合理备选。见 [[软件/Obsidian]]。
+- **Obsidian 是例外**：仓库版用系统 `electron43`，AppImage 自带上游 Electron，运行时真的不同；Obsidian 遇到 Electron 构建 bug 时，AppImage 是合理备选。见 [Obsidian](Obsidian.md)。
 
 AppImage 可能更好的场景：发行版 Electron 构建有 bug、依赖冲突把应用搞坏、bwrap 挡住 IME/portal。可能更差的场景：不带发行版 flags、自带旧 Electron、没有 fcitx/缩放 workaround、托盘/MIME 集成差。
 
@@ -209,9 +209,9 @@ ffplay -autoexit -vf scale=1560:-2 ~/视频/test.mp4   # 没有 mpv 时
 
 ## 相关
 
-- [[00 索引]]
-- [[日志/2026-11-17]]
-- [[日志/2026-11-18]]
-- [[软件/Obsidian]]
-- [[包管理/更新策略与缓存]]
+- [00 索引](../00%20索引.md)
+- [2026-11-17](../日志/2026-11-17.md)
+- [2026-11-18](../日志/2026-11-18.md)
+- [Obsidian](Obsidian.md)
+- [更新策略与缓存](../包管理/更新策略与缓存.md)
 - session：`ses_e1800c062ffeMtH592e023m504`（2026-11-17 13:33–13:41）、`ses_e15ce88daffedzd5XfORqfo9Ni`（2026-11-17 23:47–2026-11-18 00:38）

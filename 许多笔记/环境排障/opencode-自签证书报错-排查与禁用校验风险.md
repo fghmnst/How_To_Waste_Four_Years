@@ -214,6 +214,6 @@ node -e "fetch('https://api.deepseek.com/',{method:'HEAD'}).then(r=>console.log(
 
 ## 相关
 
-- [[somezhishi/somezhishi|somezhishi 库索引]]
-- [[somezhishi/工具速查/opencode-TUI-速查表|opencode TUI 速查表]]
-- [[somezhishi/环境排障/GitHub-不挂代理也能推送-原因与排查|GitHub 不挂代理也能推送]]（同为"代理/网络路径"排障）
+- [somezhishi 库索引](../somezhishi.md)
+- [opencode TUI 速查表](../工具速查/opencode-TUI-速查表.md)
+- [GitHub 不挂代理也能推送](GitHub-不挂代理也能推送-原因与排查.md)（同为"代理/网络路径"排障）

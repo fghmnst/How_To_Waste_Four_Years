@@ -220,4 +220,4 @@ Wikipedia 主页、Reddit 在 curl 下都是 200，但 DeepSeek Fetch 一律 404
 
 ---
 
-关联：[[somezhishi/somezhishi|somezhishi]] · [[somezhishi/工具速查/opencode-TUI-速查表|opencode TUI 速查表]]
+关联：[somezhishi](../somezhishi.md) · [opencode TUI 速查表](opencode-TUI-速查表.md)

@@ -217,4 +217,4 @@ Restart-Service wuauserv -ErrorAction SilentlyContinue
 
 ## 关联
 
-[[2026秋 Index]] · [[每日日志/大二上/W10/2026-11-09|2026-11-09 日志]] · [[somezhishi/环境排障/WSL-串口权限-dialout组与chmod临时方案|WSL 串口权限]] · [[somezhishi/工具速查/内网穿透-反向SSH远程WSL|反向 SSH 远程 WSL]] · [[somezhishi/somezhishi|somezhishi]]
+[[2026秋 Index]] · [[每日日志/大二上/W10/2026-11-09|2026-11-09 日志]] · [WSL 串口权限](WSL-串口权限-dialout组与chmod临时方案.md) · [反向 SSH 远程 WSL](../工具速查/内网穿透-反向SSH远程WSL.md) · [somezhishi](../somezhishi.md)

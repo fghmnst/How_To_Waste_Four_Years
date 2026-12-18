@@ -6,7 +6,7 @@ tags: [指南, ssh, 工具]
 # DSHGo-远程连接机制
 
 > 用途：搞清 DSH Go 怎么远程连电脑，以及它到底算不算“内网穿透 / 异地组网”。
-> 配套：本机环境见 [[somezhishi/工具速查/DSHGo-本机Linux与PRoot|DSH Go 本机 Linux 与 PRoot]]；通用策略见 [[somezhishi/工具速查/远程访问-内网穿透与虚拟组网|远程访问：内网穿透与虚拟组网]]。
+> 配套：本机环境见 [DSH Go 本机 Linux 与 PRoot](DSHGo-本机Linux与PRoot.md)；通用策略见 [远程访问：内网穿透与虚拟组网](远程访问-内网穿透与虚拟组网.md)。
 > 结论先行：**两条路——SSH 直连 + 本地端口转发；DSH Remote 是“应用层远程访问 + NAT 穿越 + 中继回退 + 端到端加密”。它不叫 NAT 组网。**
 
 ## 一、两条远程路径
@@ -161,4 +161,4 @@ tags: [指南, ssh, 工具]
 
 ## 关联
 
-[[somezhishi/somezhishi|somezhishi]] · [[somezhishi/工具速查/DSHGo-本机Linux与PRoot|DSH Go 本机 Linux 与 PRoot]] · [[somezhishi/工具速查/远程访问-内网穿透与虚拟组网|远程访问：内网穿透与虚拟组网]] · [[somezhishi/工具速查/内网穿透-反向SSH远程WSL|内网穿透：反向 SSH 远程 WSL]]
+[somezhishi](../somezhishi.md) · [DSH Go 本机 Linux 与 PRoot](DSHGo-本机Linux与PRoot.md) · [远程访问：内网穿透与虚拟组网](远程访问-内网穿透与虚拟组网.md) · [内网穿透：反向 SSH 远程 WSL](内网穿透-反向SSH远程WSL.md)

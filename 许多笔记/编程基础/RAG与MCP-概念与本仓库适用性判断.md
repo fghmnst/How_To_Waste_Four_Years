@@ -62,7 +62,7 @@ tags:
 | 收益条件未到 | RAG 的价值在「语料大到无法直接读」；MCP 的价值在「接一个没有 CLI、会反复用的服务」，两者都还没出现 |
 
 > [!tip] 顺带澄清
-> Hermes 晨报**不是 RAG**：它的「检索」是 `git pull` + 按固定路径读昨日日志，属于确定性流水线；对这种固定任务，确定性流程比 RAG 更可靠。详见 [[somezhishi/环境排障/Hermes-云部署指南-飞书每日推送|Hermes 云部署指南]]。
+> Hermes 晨报**不是 RAG**：它的「检索」是 `git pull` + 按固定路径读昨日日志，属于确定性流水线；对这种固定任务，确定性流程比 RAG 更可靠。详见 [Hermes 云部署指南](../环境排障/Hermes-云部署指南-飞书每日推送.md)。
 
 ## 五、什么时候重新评估
 
@@ -87,5 +87,5 @@ tags:
 
 ## 关联
 
-- [[somezhishi/somezhishi|somezhishi]]
-- [[somezhishi/环境排障/Hermes-云部署指南-飞书每日推送|Hermes 云部署指南：飞书每日推送]]
+- [somezhishi](../somezhishi.md)
+- [Hermes 云部署指南：飞书每日推送](../环境排障/Hermes-云部署指南-飞书每日推送.md)

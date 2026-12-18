@@ -136,14 +136,14 @@ noctalia -d && pgrep -a noctalia
 - **快照**：snap-pac 自动建了 91（20:20 前）、92（20:20 后）、93（21:15 前）、94（21:15 后）。回滚会连内核/glibc 一起退，本次不需要。
 
 > [!todo] 待办
-> 写一个镜像新鲜度检测脚本：更新前对比 `/etc/pacman.d/cachyos-v3-mirrorlist` 各镜像的 `cachyos-extra-v3.db` 的 `Last-Modified` 与当前 UTC，落后太多就提示等待或换镜像。先记在 [[00 索引]] 的待办里。
+> 写一个镜像新鲜度检测脚本：更新前对比 `/etc/pacman.d/cachyos-v3-mirrorlist` 各镜像的 `cachyos-extra-v3.db` 的 `Last-Modified` 与当前 UTC，落后太多就提示等待或换镜像。先记在 [00 索引](../00%20索引.md) 的待办里。
 
 ## 相关
 
-- [[00 索引]]
-- [[日志/2026-11-20]]
-- [[包管理/更新策略与缓存]]
-- [[桌面/Noctalia 与快捷键]]
-- [[网络/代理与 Shelly 新闻]]
-- [[网络/关闭 Clash 后终端断网]]
+- [00 索引](../00%20索引.md)
+- [2026-11-20](../日志/2026-11-20.md)
+- [更新策略与缓存](更新策略与缓存.md)
+- [Noctalia 与快捷键](../桌面/Noctalia%20与快捷键.md)
+- [代理与 Shelly 新闻](../网络/代理与%20Shelly%20新闻.md)
+- [关闭 Clash 后终端断网](../网络/关闭%20Clash%20后终端断网.md)
 - session：`ses_e06f65631ffeywbnZ3D69XPtpw`

@@ -10,7 +10,7 @@ tags:
 > [!note] 缘起
 > 处理 Obsidian 日志刷屏时反复出现 `2>&1`，它是 shell 语法里最常用也最容易误解的一条。本文把"文件描述符"讲透，再拆解 `2>&1` 的每一个字符，包括它最常见的坑：**书写顺序**。
 
-相关：[[somezhishi/编程基础/Linux权限-chmod详解|Linux 权限：chmod]] · [[somezhishi/编程基础/Linux任务控制-JobControl与kill|Linux 任务控制：Job Control 与 kill]]
+相关：[Linux 权限：chmod](Linux权限-chmod详解.md) · [Linux 任务控制：Job Control 与 kill](Linux任务控制-JobControl与kill.md)
 
 ---
 

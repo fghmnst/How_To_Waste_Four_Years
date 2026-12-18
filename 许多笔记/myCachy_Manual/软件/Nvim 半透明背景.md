@@ -17,7 +17,7 @@ session: ses_e1096df28ffenL0Z0fWGF0SGd3
 > 两套不要同时开；2026-11-19 只给出方案，实际观感待对比后二选一。
 
 > [!info] 先排除一个误解
-> Chrome、VS Code、Obsidian、微信、Clash 安装后“自带半透明”**不是应用做的**，是 Hyprland 的全局窗口 opacity（0.95/0.85 + blur）。详见 [[桌面/Hyprland Lua 配置#窗口透明度与模糊]]。
+> Chrome、VS Code、Obsidian、微信、Clash 安装后“自带半透明”**不是应用做的**，是 Hyprland 的全局窗口 opacity（0.95/0.85 + blur）。详见 [Hyprland Lua 配置 · 窗口透明度与模糊](../桌面/Hyprland%20Lua%20配置.md#窗口透明度与模糊)。
 
 ## 现象
 
@@ -242,10 +242,10 @@ hyprctl getoption decoration:blur:enabled
 
 ## 相关
 
-- [[软件/Nvim 常用操作]]
-- [[软件/VS Code 与 LazyVim]]
-- [[系统/终端与字体]]
-- [[桌面/Hyprland Lua 配置]]
-- [[软件/OpenCode 配置]]
-- [[日志/2026-11-19]]
+- [Nvim 常用操作](Nvim%20常用操作.md)
+- [VS Code 与 LazyVim](VS%20Code%20与%20LazyVim.md)
+- [终端与字体](../系统/终端与字体.md)
+- [Hyprland Lua 配置](../桌面/Hyprland%20Lua%20配置.md)
+- [OpenCode 配置](OpenCode%20配置.md)
+- [2026-11-19](../日志/2026-11-19.md)
 - session：`ses_e1096df28ffenL0Z0fWGF0SGd3`

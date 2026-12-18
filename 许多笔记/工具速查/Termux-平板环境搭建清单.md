@@ -7,7 +7,7 @@ tags: [指南, 工具, linux, git, ssh]
 
 > 用途：华为平板 Termux 从零到可用的完整命令清单，按顺序执行即可。
 > 约定：命令默认在**平板 Termux** 执行；标「WSL」的在电脑上执行；server 相关值一律用占位符（写位置不写值）。
-> 配套概念笔记：[[somezhishi/工具速查/Termux-入门与核心概念|Termux 入门与核心概念]]
+> 配套概念笔记：[Termux 入门与核心概念](Termux-入门与核心概念.md)
 
 > [!info] 当前进度（2026-10-10）
 > - **AI 助手**：opencode 2.0.22 ✅ / CCB 2.8.4 ✅（均已配置 provider、可正常对话；安装与注意见下文专章）
@@ -199,7 +199,7 @@ EOF
 chmod +x "$PREFIX/bin/checkbin"
 ```
 
-用法：`checkbin 文件1 文件2`；原理见 [[somezhishi/工具速查/Termux-入门与核心概念|概念笔记]]第三节。
+用法：`checkbin 文件1 文件2`；原理见 [概念笔记](Termux-入门与核心概念.md)第三节。
 
 **A.6 总验收**
 

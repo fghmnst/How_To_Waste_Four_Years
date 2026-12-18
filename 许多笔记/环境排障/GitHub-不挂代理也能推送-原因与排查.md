@@ -181,7 +181,7 @@ git log -1 --format='%ae'   # 应显示 noreply 地址
 git push
 ```
 
-- 若 commit **已经推送过**：不能 amend（会改写公开历史），只能把旧邮箱加进 GitHub 账号来消除影响（见 [[somezhishi/工具速查/GitHub贡献计算-规则与排查|GitHub 贡献计算]]）；
+- 若 commit **已经推送过**：不能 amend（会改写公开历史），只能把旧邮箱加进 GitHub 账号来消除影响（见 [GitHub 贡献计算](../工具速查/GitHub贡献计算-规则与排查.md)）；
 - 判断本机正在用哪个文件里的邮箱：`git config --show-origin user.email`，输出里 `file:` 后面的路径就是来源（本仓库没有仓库级配置时，来源就是 `~/.gitconfig`）。
 
 ### 多机自查清单（换电脑 / 重装系统后各跑一次）
@@ -215,4 +215,4 @@ git log -5 --format='%h %ae'           # 回顾最近几条提交实际用的邮
 
 ## 关联
 
-[[somezhishi/编程基础/Git多远程-切换与双仓库同步|Git 多远程]] · [[somezhishi/编程基础/SSH密钥-修改口令与ssh-keygen参数详解|SSH 密钥]] · [[somezhishi/工具速查/GitHub贡献计算-规则与排查|GitHub 贡献计算]] · [[somezhishi/环境排障/SSH代理隧道-ProxyCommand与端口对齐|SSH 代理隧道]] · [[somezhishi/somezhishi|somezhishi]]
+[Git 多远程](../编程基础/Git多远程-切换与双仓库同步.md) · [SSH 密钥](../编程基础/SSH密钥-修改口令与ssh-keygen参数详解.md) · [GitHub 贡献计算](../工具速查/GitHub贡献计算-规则与排查.md) · [SSH 代理隧道](SSH代理隧道-ProxyCommand与端口对齐.md) · [somezhishi](../somezhishi.md)

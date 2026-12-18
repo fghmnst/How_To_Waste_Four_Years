@@ -294,5 +294,5 @@ WSLg 的本质是**本地 RDP 远程桌面 + RAIL**：每个 Linux 窗口被编�
 
 ## 关联
 
-- [[somezhishi/编程基础/Linux任务控制-JobControl与kill|Linux 任务控制：Job Control 与 kill]]（T 态挂起、nohup/setsid 的底层机制）
+- [Linux 任务控制：Job Control 与 kill](../编程基础/Linux任务控制-JobControl与kill.md)（T 态挂起、nohup/setsid 的底层机制）
 - [[归档/30天学习/30天学习 Index]] · [[归档/30天学习/术语表/术语表|术语表]]

@@ -13,7 +13,7 @@ session: ses_e108cb036ffe0HwuSdbh7sO38u
 >
 > 当前**未安装**（2026-11-19 实测：`pacman -Q clamav` 未找到，`/var/lib/clamav` 不存在，`clamav-freshclam` inactive）。
 >
-> 它防不住 AUR 恶意 PKGBUILD、`curl | bash`、浏览器 0day、钓鱼——这些见 [[系统/安全与账户]]。别把“装了杀毒”当成安全基线。
+> 它防不住 AUR 恶意 PKGBUILD、`curl | bash`、浏览器 0day、钓鱼——这些见 [安全与账户](../系统/安全与账户.md)。别把“装了杀毒”当成安全基线。
 
 ## 一、它能做什么 / 不能做什么
 
@@ -182,8 +182,8 @@ rm -f /tmp/eicar.com
 
 ## 相关
 
-- [[系统/安全与账户]]（威胁模型、AUR 审查、SSH、钓鱼）
-- [[网络/代理与 Shelly 新闻]]（Clash 7897、`~/.zshenv`）
-- [[包管理/更新策略与缓存]]
-- [[日志/2026-11-19]]
+- [安全与账户](../系统/安全与账户.md)（威胁模型、AUR 审查、SSH、钓鱼）
+- [代理与 Shelly 新闻](../网络/代理与%20Shelly%20新闻.md)（Clash 7897、`~/.zshenv`）
+- [更新策略与缓存](../包管理/更新策略与缓存.md)
+- [2026-11-19](../日志/2026-11-19.md)
 - session：`ses_e108cb036ffe0HwuSdbh7sO38u`

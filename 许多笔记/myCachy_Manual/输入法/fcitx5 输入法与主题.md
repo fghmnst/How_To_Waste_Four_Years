@@ -193,10 +193,10 @@ noctalia msg config-get theme.templates.user.fcitx5.enabled
 
 ## 相关
 
-- [[00 索引]]
-- [[日志/2026-11-15]]
-- [[日志/2026-11-16]]
-- [[系统/终端与字体]]
-- [[硬件/亮度与续航]]
-- [[软件/QQ 与微信]]
+- [00 索引](../00%20索引.md)
+- [2026-11-15](../日志/2026-11-15.md)
+- [2026-11-16](../日志/2026-11-16.md)
+- [终端与字体](../系统/终端与字体.md)
+- [亮度与续航](../硬件/亮度与续航.md)
+- [QQ 与微信](../软件/QQ%20与微信.md)
 - session：`ses_e221cc717ffevD1QdUjlj1eqT6`、`ses_e1e341b4bffeo33PtCtxPxIH9P`、`ses_e1e32d135ffe5k8NL0KpW8sNWT`

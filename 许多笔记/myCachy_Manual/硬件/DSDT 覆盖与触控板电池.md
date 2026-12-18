@@ -97,9 +97,9 @@ grep -i -A5 -E "touchpad|GTP|BLTP" /proc/bus/input/devices
 
 ## 相关
 
-- [[00 索引]]
-- [[日志/2026-11-15]]
-- [[硬件/风扇与散热]]
-- [[硬件/亮度与续航]]
-- [[桌面/Hyprland Lua 配置]]
+- [00 索引](../00%20索引.md)
+- [2026-11-15](../日志/2026-11-15.md)
+- [风扇与散热](风扇与散热.md)
+- [亮度与续航](亮度与续航.md)
+- [Hyprland Lua 配置](../桌面/Hyprland%20Lua%20配置.md)
 - session：`ses_e203beb89ffedUW1THQUJf4w9E`（2026-11-15 23:12–11-16 00:48）

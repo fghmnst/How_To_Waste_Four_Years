@@ -267,7 +267,7 @@ Python：打开 `.py` → `<Space>db` → `<Space>dc` → 选 `Launch file`。
 
 ## 相关
 
-- [[00 索引]]
-- [[软件/VS Code 与 LazyVim]]
-- [[日志/2026-11-18]]
+- [00 索引](../00%20索引.md)
+- [VS Code 与 LazyVim](VS%20Code%20与%20LazyVim.md)
+- [2026-11-18](../日志/2026-11-18.md)
 - session：`ses_e1372749cffekBKxDFYSRns9aG`

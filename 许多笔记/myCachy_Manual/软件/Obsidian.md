@@ -95,11 +95,11 @@ Exec=/home/fghmnst/Applications/Obsidian-1.15.1.AppImage --ozone-platform=waylan
 ## 包管理补充
 
 - 对 `obsidian` 这个仓库包，`sudo pacman -S obsidian` 与 `paru -S obsidian` 没有实质区别；paru 最终也是调用 pacman。
-- 少一层包装、输出干净，排查问题变量更少。详见 [[包管理/更新策略与缓存]]。
+- 少一层包装、输出干净，排查问题变量更少。详见 [更新策略与缓存](../包管理/更新策略与缓存.md)。
 
 ## 相关
 
-- [[00 索引]]
-- [[日志/2026-11-17]]
-- [[软件/QQ 与微信]]
+- [00 索引](../00%20索引.md)
+- [2026-11-17](../日志/2026-11-17.md)
+- [QQ 与微信](QQ%20与微信.md)
 - session：`ses_e17ffbcfaffe4V5KQ1A21hEpQ9`（2026-11-17 13:34–14:16）

@@ -11,7 +11,7 @@ session: ses_e18173780ffe9iYjVb4DW0CuF4, ses_e17db875effeJ7PZTwOgGmQtia, ses_e10
 > [!success] 结论
 > `shelly` 拉不到 Arch 新闻，根因是 **`archlinux.org` 直连 TLS 被重置，而终端没有代理环境变量**；Clash 只监听 `127.0.0.1:7897`，当时没有开 TUN。新建 `~/.zshenv` 写入代理变量后，CLI 已恢复。
 >
-> 2026-11-19 补：TUN 曾用于覆盖 GUI（Chrome 等）。**同日 08:47 已删除 `~/.zshenv` 的代理变量**，改为“默认直连、需要时开 TUN”——env 在 Clash 退出后会残留成死端口，导致 opencode/git/curl 全部 `ECONNREFUSED`。见 [[网络/关闭 Clash 后终端断网]]。
+> 2026-11-19 补：TUN 曾用于覆盖 GUI（Chrome 等）。**同日 08:47 已删除 `~/.zshenv` 的代理变量**，改为“默认直连、需要时开 TUN”——env 在 Clash 退出后会残留成死端口，导致 opencode/git/curl 全部 `ECONNREFUSED`。见 [关闭 Clash 后终端断网](关闭%20Clash%20后终端断网.md)。
 >
 > 镜像源方面：**国内源有必要，而且已经在用**，不需要为了新闻失败去改镜像；Arch 的备用源里仍有海外地址，属于可选优化，已暂停。
 
@@ -66,7 +66,7 @@ export NO_PROXY="$no_proxy"
 ### 为什么这样写（已被 2026-11-19 的结论推翻）
 
 > [!warning] 这套写法已废弃
-> `.zshenv` 会被**所有** zsh（含非交互脚本、编辑器调起的子进程）读取，等于把“代理状态”固化进每一个进程。Clash 一退出，所有继承者都指向死端口。正确做法是只保留 TUN 一个开关，见 [[网络/关闭 Clash 后终端断网]]。
+> `.zshenv` 会被**所有** zsh（含非交互脚本、编辑器调起的子进程）读取，等于把“代理状态”固化进每一个进程。Clash 一退出，所有继承者都指向死端口。正确做法是只保留 TUN 一个开关，见 [关闭 Clash 后终端断网](关闭%20Clash%20后终端断网.md)。
 
 - ~~用 `.zshenv` 而不是 `.zshrc`：所有 zsh 进程都会读它~~ → 这既是它当时生效的原因，也是它出问题的原因。
 - `no_proxy` 里写镜像地址和 `.cn`：避免下载包、访问国内镜像时也绕 Clash，慢且费订阅流量。`.cn` 后缀和 `192.168.0.0/16` 这类 CIDR 已用 curl 8.23 实测识别。
@@ -111,7 +111,7 @@ Server = https://geo.mirror.pkgbuild.com/$repo/os/$arch
 ### CachyOS 源的新鲜度（2026-11-20）
 
 > [!warning] 结论
-> CachyOS 的 `cachyos-extra-v3` 镜像同步**比 Arch 慢得多**，而且代理只改路径、不改内容。2026-11-20 20:20 的升级就因为在“重编窗口”里拿到旧库，导致 Noctalia 起不来；详见 [[包管理/升级后 Noctalia 桌面消失]]。
+> CachyOS 的 `cachyos-extra-v3` 镜像同步**比 Arch 慢得多**，而且代理只改路径、不改内容。2026-11-20 20:20 的升级就因为在“重编窗口”里拿到旧库，导致 Noctalia 起不来；详见 [升级后 Noctalia 桌面消失](../包管理/升级后%20Noctalia%20桌面消失.md)。
 
 | 镜像 | DB `Last-Modified`（21:26） | 落后 | 速度 |
 |---|---|---|---|
@@ -136,8 +136,8 @@ date -u
 
 `clash-verge-rev-bin 2.5.10-1`，`clash-verge-service` enabled + active。TUN 曾于 2026-11-19 00:59 开启（`Meta` 198.18.0.1/30，默认路由表 2022），**08:47 起改为按需手动开关**；2026-11-20 21:16 为镜像实测又开过一次。系统代理始终由 Verge 关闭。
 
-- 终端**不再设置代理变量**（`~/.zshenv` 已清空为注释）；需要特殊网络时开 TUN，见 [[网络/关闭 Clash 后终端断网]]。
-- Chrome 实测**不读 gsettings 的系统代理**：TUN 之前它直连 Google 被墙，TUN 之后正常；排查见 [[网络/Chrome 不走代理与 TUN]]。
+- 终端**不再设置代理变量**（`~/.zshenv` 已清空为注释）；需要特殊网络时开 TUN，见 [关闭 Clash 后终端断网](关闭%20Clash%20后终端断网.md)。
+- Chrome 实测**不读 gsettings 的系统代理**：TUN 之前它直连 Google 被墙，TUN 之后正常；排查见 [Chrome 不走代理与 TUN](Chrome%20不走代理与%20TUN.md)。
 - GUI 应用现在不需要额外配置；root 进程、SSH 也被 TUN 覆盖（`ssh -T git@github.com` 正常）。
 - 升级后 TUN 失效的处理：
 
@@ -148,7 +148,7 @@ sudo clash-verge-service-uninstall
 sudo clash-verge-service-install
 ```
 
-- 服务安装/网络路由的坑见 [[网络/VPN 与代理工具]]。
+- 服务安装/网络路由的坑见 [VPN 与代理工具](VPN%20与代理工具.md)。
 
 ## 未完成 / 风险
 
@@ -163,10 +163,10 @@ sudo clash-verge-service-install
 
 ## 相关
 
-- [[00 索引]]
-- [[网络/Chrome 不走代理与 TUN]]
-- [[网络/VPN 与代理工具]]
-- [[日志/2026-11-17]]
-- [[包管理/更新策略与缓存]]
-- [[包管理/升级后 Noctalia 桌面消失]]
+- [00 索引](../00%20索引.md)
+- [Chrome 不走代理与 TUN](Chrome%20不走代理与%20TUN.md)
+- [VPN 与代理工具](VPN%20与代理工具.md)
+- [2026-11-17](../日志/2026-11-17.md)
+- [更新策略与缓存](../包管理/更新策略与缓存.md)
+- [升级后 Noctalia 桌面消失](../包管理/升级后%20Noctalia%20桌面消失.md)
 - session：`ses_e18173780ffe9iYjVb4DW0CuF4`（13:09–13:13）、`ses_e17db875effeJ7PZTwOgGmQtia`（14:14–14:27）、`ses_e109a538cffeFu4eY0iVW3DxJu`（2026-11-19）、`ses_e06f65631ffeywbnZ3D69XPtpw`（2026-11-20 镜像实测）

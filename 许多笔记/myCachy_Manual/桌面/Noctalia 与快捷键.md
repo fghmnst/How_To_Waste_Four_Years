@@ -146,7 +146,7 @@ session: ses_e2037d37bffedYypC6JISGQv7J, ses_e203277b1ffeXpFnJtLsF7tSdl, ses_e20
 > [!success] 结论
 > `Super+Shift+S` 框选、`Super+Ctrl+Shift+S` 全屏、`Super+P` 取色。前两个走 Noctalia：框选/抓屏后按**有效配置**把 PNG 复制进剪贴板（待实测），并用管道交给 **swash** 标注；`save_to_file = false`，所以**不会自动落盘**，要文件得在 swash 里另存。
 >
-> **5.6.0 仍没有滚动截图**（模式只有 region / window / fullscreen / annotate）。长截图方案见 [[软件/滚动截图]]。
+> **5.6.0 仍没有滚动截图**（模式只有 region / window / fullscreen / annotate）。长截图方案见 [滚动截图](../软件/滚动截图.md)。
 
 ### 1. 从按键到真实链路
 
@@ -177,7 +177,7 @@ session: ses_e2037d37bffedYypC6JISGQv7J, ses_e203277b1ffeXpFnJtLsF7tSdl, ses_e20
 `noctalia msg config-get shell.screenshot.copy_to_clipboard` 返回 **true**，说明这个键上 `settings.toml` 覆盖了 `config.toml`。因此：
 
 - 改截图行为用 `noctalia msg config-set ...` 或设置 GUI；只改 `config.toml` 可能不生效。
-- `settings.toml` 里同时放着 `[brightness] minimum_brightness = 0.05`，这就是 [[硬件/亮度与续航]] 里“`config.toml` 找不到”的原因。
+- `settings.toml` 里同时放着 `[brightness] minimum_brightness = 0.05`，这就是 [亮度与续航](../硬件/亮度与续航.md) 里“`config.toml` 找不到”的原因。
 
 > [!warning] 待实测
 > “进剪贴板”来自 `config-get`，还没真按一次 `Super+Shift+S` 验证。下次截图后跑 `wl-paste -t image/png >/dev/null && echo ok` 确认。
@@ -251,7 +251,7 @@ label_content = "percent"  # percent | time | rate
 
 ### 最低亮度
 
-运行时 `noctalia msg config-get brightness.minimum_brightness` 返回 **0.05**；`config.toml` 里没有，值实际在 `~/.local/state/noctalia/settings.toml` 的 `[brightness] minimum_brightness = 0.05`。是否重启后保留待验证，详见 [[硬件/亮度与续航]]。
+运行时 `noctalia msg config-get brightness.minimum_brightness` 返回 **0.05**；`config.toml` 里没有，值实际在 `~/.local/state/noctalia/settings.toml` 的 `[brightness] minimum_brightness = 0.05`。是否重启后保留待验证，详见 [亮度与续航](../硬件/亮度与续航.md)。
 
 ### TOML 坑
 
@@ -293,17 +293,17 @@ ldd /usr/bin/noctalia | grep "not found"            # 有输出 = 缺库，通�
 noctalia -d                                         # 修复后后台启动
 ```
 
-- 2026-11-20 实际踩过：升级把 `libjxl` 升到 0.13，而 CachyOS 的 `noctalia` 还是按 0.12 编译，启动报 `libjxl.so.0.12: cannot open shared object file`。完整根因、镜像滞后与修复见 [[包管理/升级后 Noctalia 桌面消失]]。
+- 2026-11-20 实际踩过：升级把 `libjxl` 升到 0.13，而 CachyOS 的 `noctalia` 还是按 0.12 编译，启动报 `libjxl.so.0.12: cannot open shared object file`。完整根因、镜像滞后与修复见 [升级后 Noctalia 桌面消失](../包管理/升级后%20Noctalia%20桌面消失.md)。
 - 配置都在：`~/.config/noctalia/config.toml` 与 `~/.local/state/noctalia/settings.toml`，进程起不来时它们不会被改写。
 
 ## 相关
 
-- [[00 索引]]
-- [[日志/2026-11-15]]
-- [[日志/2026-11-17]]
-- [[日志/2026-11-18]]
-- [[桌面/Hyprland Lua 配置]]
-- [[包管理/升级后 Noctalia 桌面消失]]
-- [[硬件/亮度与续航]]
-- [[硬件/DSDT 覆盖与触控板电池]]
+- [00 索引](../00%20索引.md)
+- [2026-11-15](../日志/2026-11-15.md)
+- [2026-11-17](../日志/2026-11-17.md)
+- [2026-11-18](../日志/2026-11-18.md)
+- [Hyprland Lua 配置](Hyprland%20Lua%20配置.md)
+- [升级后 Noctalia 桌面消失](../包管理/升级后%20Noctalia%20桌面消失.md)
+- [亮度与续航](../硬件/亮度与续航.md)
+- [DSDT 覆盖与触控板电池](../硬件/DSDT%20覆盖与触控板电池.md)
 - session：`ses_e2037d37bffedYypC6JISGQv7J`、`ses_e203277b1ffeXpFnJtLsF7tSdl`、`ses_e2028f7fbffej6TMzIMSaexkVL`、`ses_e15b54b46ffeGB6nZZ7V6ZoysS`

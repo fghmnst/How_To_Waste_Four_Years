@@ -6,7 +6,7 @@ tags: [入门, 工具, linux, 项目]
 # DSHGo-本机Linux与PRoot
 
 > 用途：搞清 DSH Go 在安卓手机上提供的 Linux 环境到底是什么，和 Termux 有什么本质区别。
-> 配套：Termux 基础见 [[somezhishi/工具速查/Termux-入门与核心概念|Termux 入门与核心概念]]；远程连接见 [[somezhishi/工具速查/DSHGo-远程连接机制|DSH Go 远程连接机制]]。
+> 配套：Termux 基础见 [Termux 入门与核心概念](Termux-入门与核心概念.md)；远程连接见 [DSH Go 远程连接机制](DSHGo-远程连接机制.md)。
 > 结论先行：**它不是虚拟机，而是 PRoot 系统调用翻译层 + Ubuntu glibc 用户态。**
 
 ## 一、一句话结论
@@ -176,4 +176,4 @@ Direct 模式不启动 PRoot，而是用 rootfs 里的 glibc 动态链接器直�
 
 ## 关联
 
-[[somezhishi/somezhishi|somezhishi]] · [[somezhishi/工具速查/Termux-入门与核心概念|Termux 入门与核心概念]] · [[somezhishi/工具速查/Termux-平板环境搭建清单|Termux 平板环境搭建清单]] · [[somezhishi/工具速查/DSHGo-远程连接机制|DSH Go 远程连接机制]] · [[somezhishi/工具速查/远程访问-内网穿透与虚拟组网|远程访问：内网穿透与虚拟组网]]
+[somezhishi](../somezhishi.md) · [Termux 入门与核心概念](Termux-入门与核心概念.md) · [Termux 平板环境搭建清单](Termux-平板环境搭建清单.md) · [DSH Go 远程连接机制](DSHGo-远程连接机制.md) · [远程访问：内网穿透与虚拟组网](远程访问-内网穿透与虚拟组网.md)

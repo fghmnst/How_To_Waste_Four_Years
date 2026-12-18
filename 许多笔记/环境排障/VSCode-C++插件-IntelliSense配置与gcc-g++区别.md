@@ -115,4 +115,4 @@ sudo apt install g++
 
 ---
 
-关联：[[somezhishi/somezhishi|somezhishi 索引]]
+关联：[somezhishi 索引](../somezhishi.md)

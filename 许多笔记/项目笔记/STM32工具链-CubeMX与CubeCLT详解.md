@@ -17,7 +17,7 @@ tags:
 | 维度 | STM32CubeMX | STM32CubeCLT |
 |---|---|---|
 | 全称 | Cube Microcontroller eXpander | Cube Command Line Tools |
-| 形态 | 图形界面程序（Java 编写，依赖 JRE，见 [[somezhishi/编程基础/Linux权限-chmod详解\|Linux 权限：chmod]] 的 JRE 案例） | 一组命令行工具打包，无界面 |
+| 形态 | 图形界面程序（Java 编写，依赖 JRE，见 [Linux 权限：chmod](../编程基础/Linux权限-chmod详解.md) 的 JRE 案例） | 一组命令行工具打包，无界面 |
 | 核心输入 | `.ioc` 文件（引脚、时钟树、外设、中间件配置） | 源码 + 构建配置（CMakeLists / Makefile / 工具链文件） |
 | 核心输出 | HAL 初始化代码（`Core/`）、启动文件、链接脚本 `.ld`、CMake 工程骨架 | `.elf/.bin/.hex` 固件、烧录进芯片、GDB 调试会话 |
 | 包含什么 | 外设/时钟配置器、代码生成模板、固件包（HAL 库）管理 | arm-none-eabi GCC、CMake、Ninja、STM32CubeProgrammer CLI、ST-LINK GDB server 等 |
@@ -27,7 +27,7 @@ tags:
 
 ## 二、联系
 
-1. **上下游衔接**：CubeMX 生成的 CMake 工程（`CMakeLists.txt`、`CMakePresets.json`、`cmake/gcc-arm-none-eabi.cmake`）正是 CLT 里那套 gcc + cmake + ninja 的输入；`DDM_test` 就是这个结构。构建概念见 [[somezhishi/编程基础/构建工具链-CMake与make与Ninja详解\|构建工具链：CMake、make 与 Ninja]]。
+1. **上下游衔接**：CubeMX 生成的 CMake 工程（`CMakeLists.txt`、`CMakePresets.json`、`cmake/gcc-arm-none-eabi.cmake`）正是 CLT 里那套 gcc + cmake + ninja 的输入；`DDM_test` 就是这个结构。构建概念见 [构建工具链：CMake、make 与 Ninja](../编程基础/构建工具链-CMake与make与Ninja详解.md)。
 2. **闭环工作流**：CubeMX 配 `.ioc` → Generate Code → 构建 → 烧录调试 → 要改外设 → 回 CubeMX 重新生成；用户代码写在 `USER CODE BEGIN/END` 区内可避免被覆盖。
 3. **替代关系**：CubeCLT 是「无 IDE 纯命令行」场景的全家桶；VS Code 的 STM32 扩展 3.10 已用 **bundle 管理器按需下载工具，取代 all-in-one 的 CubeCLT**——相当于「拆散版 CLT」。
 
@@ -120,6 +120,6 @@ echo 'export PATH=$HOME/opt/arm-gnu-toolchain-*-x86_64-arm-none-eabi/bin:$PATH' 
 
 ## 关联
 
-- [[somezhishi/somezhishi|somezhishi]]
-- [[somezhishi/编程基础/构建工具链-CMake与make与Ninja详解|构建工具链：CMake、make 与 Ninja]]
-- [[somezhishi/编程基础/Linux权限-chmod详解|Linux 权限：chmod 与文件权限基础]]
+- [somezhishi](../somezhishi.md)
+- [构建工具链：CMake、make 与 Ninja](../编程基础/构建工具链-CMake与make与Ninja详解.md)
+- [Linux 权限：chmod 与文件权限基础](../编程基础/Linux权限-chmod详解.md)

@@ -11,7 +11,7 @@ tags:
 > [!note] 缘起
 > 一次真实事故：密钥创建时设了口令（passphrase），导致 WSL 里 SSH 认证一直被服务器拒绝（`Permission denied (publickey)`）——因为客户端拿不到口令就无法用私钥签名。本文完整讲解"移除口令"的每一个命令与参数。
 
-相关：[[somezhishi/编程基础/Linux权限-chmod详解|Linux 权限：chmod]]
+相关：[Linux 权限：chmod](Linux权限-chmod详解.md)
 
 ---
 

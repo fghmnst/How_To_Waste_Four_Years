@@ -6,7 +6,7 @@ tags: [指南, 工具, linux, ssh, 项目]
 # DSHGo与远程访问-原理与选型
 
 > 用途：一篇看完 DSH Go 的本机 Linux 环境、远程连接机制，以及通用的内网穿透 / 虚拟组网 / ZTNA 选型。
-> 拆分细节：[[somezhishi/工具速查/DSHGo-本机Linux与PRoot|DSH Go 本机 Linux 与 PRoot]]、[[somezhishi/工具速查/DSHGo-远程连接机制|DSH Go 远程连接机制]]、[[somezhishi/工具速查/远程访问-内网穿透策略|内网穿透策略]]、[[somezhishi/工具速查/远程访问-虚拟组网与ZTNA|虚拟组网与 ZTNA]]。
+> 拆分细节：[DSH Go 本机 Linux 与 PRoot](DSHGo-本机Linux与PRoot.md)、[DSH Go 远程连接机制](DSHGo-远程连接机制.md)、[内网穿透策略](远程访问-内网穿透策略.md)、[虚拟组网与 ZTNA](远程访问-虚拟组网与ZTNA.md)。
 > 结论先行：**DSH Go 本机不是虚拟机，是 PRoot + Ubuntu glibc；DSH Remote 不是“NAT 组网”，是应用层 P2P NAT 穿越 + 中继回退 + E2EE。**
 
 ## 目录
@@ -547,4 +547,4 @@ NAT 类型与打洞难度：
 
 ## 关联
 
-[[somezhishi/somezhishi|somezhishi]] · [[somezhishi/工具速查/DSHGo-本机Linux与PRoot|DSH Go 本机 Linux 与 PRoot]] · [[somezhishi/工具速查/DSHGo-远程连接机制|DSH Go 远程连接机制]] · [[somezhishi/工具速查/远程访问-内网穿透与虚拟组网|远程访问：内网穿透与虚拟组网]] · [[somezhishi/工具速查/远程访问-内网穿透策略|远程访问：内网穿透策略]] · [[somezhishi/工具速查/远程访问-虚拟组网与ZTNA|远程访问：虚拟组网与 ZTNA]] · [[somezhishi/工具速查/内网穿透-反向SSH远程WSL|内网穿透：反向 SSH 远程 WSL]]
+[somezhishi](../somezhishi.md) · [DSH Go 本机 Linux 与 PRoot](DSHGo-本机Linux与PRoot.md) · [DSH Go 远程连接机制](DSHGo-远程连接机制.md) · [远程访问：内网穿透与虚拟组网](远程访问-内网穿透与虚拟组网.md) · [远程访问：内网穿透策略](远程访问-内网穿透策略.md) · [远程访问：虚拟组网与 ZTNA](远程访问-虚拟组网与ZTNA.md) · [内网穿透：反向 SSH 远程 WSL](内网穿透-反向SSH远程WSL.md)

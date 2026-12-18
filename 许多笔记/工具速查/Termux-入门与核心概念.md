@@ -6,7 +6,7 @@ tags: [入门, 工具, linux]
 # Termux-入门与核心概念
 
 > 用途：搞清 Termux 是什么、不是什么，以及几个必须先懂的概念（Bionic/glibc、仓库与签名、pkg 与 apt）。
-> 配套操作清单见 [[somezhishi/工具速查/Termux-平板环境搭建清单|Termux 平板环境搭建清单]]。
+> 配套操作清单见 [Termux 平板环境搭建清单](Termux-平板环境搭建清单.md)。
 
 ## 一、Termux 是什么
 

@@ -78,7 +78,7 @@ hl.monitor({
 ```
 
 - 当前 `variables.lua` 里 `MONITOR1 = ""`，等于“匹配所有显示器”；单屏没问题，接外屏要留意。
-- 详见 [[显示/内屏刷新率与功耗]]。
+- 详见 [内屏刷新率与功耗](../显示/内屏刷新率与功耗.md)。
 
 ### 运行时切换刷新率
 
@@ -126,7 +126,7 @@ hyprctl getoption decoration:blur:enabled
 hyprctl clients | grep -E 'class|title'
 ```
 
-相关：[[软件/Nvim 半透明背景]]
+相关：[Nvim 半透明背景](../软件/Nvim%20半透明背景.md)
 
 ## 常见坑
 
@@ -177,8 +177,8 @@ hyprctl reload
 
 ## 相关
 
-- [[00 索引]]
-- [[显示/内屏刷新率与功耗]]
-- [[桌面/Noctalia 与快捷键]]
-- [[输入法/fcitx5 输入法与主题]]
+- [00 索引](../00%20索引.md)
+- [内屏刷新率与功耗](../显示/内屏刷新率与功耗.md)
+- [Noctalia 与快捷键](Noctalia%20与快捷键.md)
+- [fcitx5 输入法与主题](../输入法/fcitx5%20输入法与主题.md)
 - session：`ses_e1e26d4d7ffe8Uj0u7ZwIv4orT`（触控板）、`ses_e18244a3dffeqboF1BkFrt3aNg`（刷新率）

@@ -160,9 +160,9 @@ cp -a ~/.config/opencode/cli.json.bak.2026-11-18-1129 ~/.config/opencode/cli.jso
 
 ## 相关
 
-- [[00 索引]]
-- [[日志/2026-11-16]]
-- [[日志/2026-11-18]]
-- [[桌面/Hyprland Lua 配置]]
-- [[显示/内屏刷新率与功耗]]
+- [00 索引](../00%20索引.md)
+- [2026-11-16](../日志/2026-11-16.md)
+- [2026-11-18](../日志/2026-11-18.md)
+- [Hyprland Lua 配置](../桌面/Hyprland%20Lua%20配置.md)
+- [内屏刷新率与功耗](../显示/内屏刷新率与功耗.md)
 - session：`ses_e1afe6066ffeJOXd1biMXt0WDH`、`ses_e1ff13961ffelLzwDiH2sZKEGw`、`ses_e1357874fffe8OQi8Y4l5M5ge0`

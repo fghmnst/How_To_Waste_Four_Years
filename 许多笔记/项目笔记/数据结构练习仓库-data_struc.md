@@ -124,6 +124,6 @@ printf '3\n1 3 5\n5\n2 4 6 8 10\n' | ./output/PTA_mergeTwoLists
 
 - [[2026-2027 大二上学期学习计划|大二上学习计划]]（§四 数据结构）
 - [[课程笔记/数据结构/数据结构|数据结构笔记]]（链表 / typedef / 双指针归并）
-- [[somezhishi/项目笔记/数据结构学习线-Yale-CPSC223|数据结构学习线：Yale CPSC 223（补充资源）]]
+- [数据结构学习线：Yale CPSC 223（补充资源）](数据结构学习线-Yale-CPSC223.md)
 - [[2026秋 Index]]
-- [[somezhishi/somezhishi|somezhishi]]
+- [somezhishi](../somezhishi.md)

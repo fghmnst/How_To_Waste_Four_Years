@@ -46,7 +46,7 @@ obsidian-gui &    # 命令尾部加 &，提示符立即返回
 ### 1.4 输出重定向（详见专篇）
 
 `> 文件` / `>>` / `/dev/null` / `2>&1` / `&>` 的完整解释与「书写顺序」坑，见
-[[somezhishi/编程基础/Linux重定向-文件描述符与2&1详解|Linux 重定向：文件描述符与 2>&1 详解]]。
+[Linux 重定向：文件描述符与 2>&1 详解](Linux重定向-文件描述符与2&1详解.md)。
 
 这里只记结论：`obsidian-gui > ~/obsidian.log 2>&1 &` 让日志落盘、不刷屏，出问题 `tail ~/obsidian.log`。
 
@@ -242,6 +242,6 @@ pkill -HUP nginx            # 给所有 nginx 进程发 HUP 重载配置
 
 ## 关联
 
-- [[somezhishi/编程基础/Linux权限-chmod详解|Linux 权限：chmod 与文件权限基础]]
-- [[somezhishi/编程基础/Linux重定向-文件描述符与2&1详解|Linux 重定向：文件描述符与 2>&1 详解]]
-- [[somezhishi/环境排障/Obsidian-启动排障|Obsidian 启动排障]]（T 态挂起实战）
+- [Linux 权限：chmod 与文件权限基础](Linux权限-chmod详解.md)
+- [Linux 重定向：文件描述符与 2>&1 详解](Linux重定向-文件描述符与2&1详解.md)
+- [Obsidian 启动排障](../环境排障/Obsidian-启动排障.md)（T 态挂起实战）

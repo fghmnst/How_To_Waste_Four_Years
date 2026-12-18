@@ -173,4 +173,4 @@ ssh -o ControlMaster=no -o ControlPath=none <别名>
 
 ## 关联
 
-[[somezhishi/环境排障/GitHub-不挂代理也能推送-原因与排查|GitHub 不挂代理也能推送]] · [[somezhishi/工具速查/内网穿透-反向SSH远程WSL|内网穿透：反向 SSH 远程 WSL]] · [[somezhishi/编程基础/SSH密钥-修改口令与ssh-keygen参数详解|SSH 密钥]] · [[somezhishi/somezhishi|somezhishi]]
+[GitHub 不挂代理也能推送](GitHub-不挂代理也能推送-原因与排查.md) · [内网穿透：反向 SSH 远程 WSL](../工具速查/内网穿透-反向SSH远程WSL.md) · [SSH 密钥](../编程基础/SSH密钥-修改口令与ssh-keygen参数详解.md) · [somezhishi](../somezhishi.md)

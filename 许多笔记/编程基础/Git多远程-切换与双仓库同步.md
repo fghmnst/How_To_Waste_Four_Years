@@ -10,7 +10,7 @@ tags:
 > [!note] 缘起
 > 笔记库已备份到 Gitee（私有仓库），如果未来想换 GitHub、或同时向两个平台备份，该怎么做？本文讲透 Git 的"远程书签"机制。
 
-相关：[[somezhishi/编程基础/SSH密钥-修改口令与ssh-keygen参数详解|SSH 密钥]] · [[somezhishi/编程基础/Linux权限-chmod详解|Linux 权限：chmod]] · [[somezhishi/编程基础/Linux任务控制-JobControl与kill|Linux 任务控制]]
+相关：[SSH 密钥](SSH密钥-修改口令与ssh-keygen参数详解.md) · [Linux 权限：chmod](Linux权限-chmod详解.md) · [Linux 任务控制](Linux任务控制-JobControl与kill.md)
 
 ---
 

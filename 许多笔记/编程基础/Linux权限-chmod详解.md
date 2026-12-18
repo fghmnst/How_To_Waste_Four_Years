@@ -111,5 +111,5 @@ file 文件              # 识别文件真实类型（二进制/脚本…）
 
 ## 关联
 
-- [[somezhishi/编程基础/Linux任务控制-JobControl与kill|Linux 任务控制：Job Control 与 kill/pkill]]
-- [[somezhishi/编程基础/Linux重定向-文件描述符与2&1详解|Linux 重定向：文件描述符与 2>&1 详解]]
+- [Linux 任务控制：Job Control 与 kill/pkill](Linux任务控制-JobControl与kill.md)
+- [Linux 重定向：文件描述符与 2>&1 详解](Linux重定向-文件描述符与2&1详解.md)

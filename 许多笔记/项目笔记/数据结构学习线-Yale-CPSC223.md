@@ -10,7 +10,7 @@ tags:
 > 2026-10-13 主线重构后立项：**W6 起接替原 C 线**（ASCII 立方体取消）的主线课程；C 语言、资料全开源、有真实项目链。本卡是资源与规划的常驻入口，动工时直接看这份，不用重新调研。
 
 > [!warning] 2026-10-18 主线调整
-> 数据结构主线已切换为**浙大陈越《数据结构》MOOC + PTA**；Yale CPSC 223 与 K&R C 转为**补充资源/项目包**。当前练习落点与进度见 [[somezhishi/项目笔记/数据结构练习仓库-data_struc|data_struc 练习仓库]]（`c_exercises/data_struc/exercise/`）。本笔记保留为 Yale 资源入口，不再承担主线进度考核。
+> 数据结构主线已切换为**浙大陈越《数据结构》MOOC + PTA**；Yale CPSC 223 与 K&R C 转为**补充资源/项目包**。当前练习落点与进度见 [data_struc 练习仓库](数据结构练习仓库-data_struc.md)（`c_exercises/data_struc/exercise/`）。本笔记保留为 Yale 资源入口，不再承担主线进度考核。
 
 ## 这是什么
 
@@ -117,7 +117,7 @@ Yale 专属，语言均为 C（缺件对照 / 做完对答案的补充源）：
 ## 关联
 
 - [[2026-2027 大二上学期学习计划|大二上学习计划]]（§二/§四）
-- [[somezhishi/项目笔记/数据结构练习仓库-data_struc|数据结构练习仓库：data_struc]]（当前主线练习落点）
-- [[somezhishi/项目笔记/一生一芯-项目简介与观望记录|一生一芯：观望记录]]（同生态长线）
-- [[somezhishi/项目笔记/ASCII旋转立方体-想做清单|ASCII 旋转立方体]]（原 C 线项目，已取消）
-- [[somezhishi/somezhishi|somezhishi]]
+- [数据结构练习仓库：data_struc](数据结构练习仓库-data_struc.md)（当前主线练习落点）
+- [一生一芯：观望记录](一生一芯-项目简介与观望记录.md)（同生态长线）
+- [ASCII 旋转立方体](ASCII旋转立方体-想做清单.md)（原 C 线项目，已取消）
+- [somezhishi](../somezhishi.md)

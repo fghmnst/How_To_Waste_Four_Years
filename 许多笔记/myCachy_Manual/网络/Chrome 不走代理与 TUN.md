@@ -13,9 +13,9 @@ session: ses_e109a538cffeFu4eY0iVW3DxJu, ses_df228b7e2ffeJbzVPj4rsCYi59
 >
 > 解决：**开 Clash Verge 的 TUN 模式**（2026-11-19 00:59 前生效）。`Meta` 接管默认路由，Chrome 不需要任何参数；TUN 开启后 Verge 自动关掉“系统代理”。
 >
-> 2026-11-19 08:47 补：代理策略改为“默认直连、按需开 TUN”，`~/.zshenv` 的终端代理变量已删除，原因见 [[网络/关闭 Clash 后终端断网]]。
+> 2026-11-19 08:47 补：代理策略改为“默认直连、按需开 TUN”，`~/.zshenv` 的终端代理变量已删除，原因见 [关闭 Clash 后终端断网](关闭%20Clash%20后终端断网.md)。
 >
-> 2026-11-24 补：**TUN 不是对所有域名都更好**。`dl.google.com` 的 IPv4/IPv6 都在国内运营商边缘，直连 28 MB/s；TUN 下 fake-ip 会把它塞进隧道，152 MB 下载在 TLS 握手阶段被断，直接导致 Chrome 升级失败。见 [[网络/TUN 模式导致 dl.google.com 下载失败]]。
+> 2026-11-24 补：**TUN 不是对所有域名都更好**。`dl.google.com` 的 IPv4/IPv6 都在国内运营商边缘，直连 28 MB/s；TUN 下 fake-ip 会把它塞进隧道，152 MB 下载在 TLS 握手阶段被断，直接导致 Chrome 升级失败。见 [TUN 模式导致 dl.google.com 下载失败](TUN%20模式导致%20dl.google.com%20下载失败.md)。
 
 ## 现象
 
@@ -98,19 +98,19 @@ curl --noproxy '*' -sS -o /dev/null -w '%{http_code} %{time_total} %{remote_ip}\
 - **fake-ip 不是故障**：`ping google.com`、`dig google.com`、`getent` 看到 `198.18.x.x` 是 mihomo 的 fake-ip 机制，真实解析在远端完成；`www.baidu.com` 等国内域名仍返回真实 IP。
 - **不要同时开系统代理**：TUN 下系统代理已被 Verge 关掉。手工再开会让部分应用多绕一层（本地 7897 仍可用，不会环路，但没必要）。
 - **关掉 TUN 就回到直连**：Chrome 不读 gsettings，也不建议加 `--proxy-server`（关 Clash 时会 `ERR_PROXY_CONNECTION_FAILED`）。需要访问被墙站点时开 TUN 即可。
-- **`~/.zshenv` 已不再设置代理**：TUN 关掉时终端就是直连（opencode/git 正常，AUR/raw/Google 失败）；不要再把变量写回去，见 [[网络/关闭 Clash 后终端断网]]。
+- **`~/.zshenv` 已不再设置代理**：TUN 关掉时终端就是直连（opencode/git 正常，AUR/raw/Google 失败）；不要再把变量写回去，见 [关闭 Clash 后终端断网](关闭%20Clash%20后终端断网.md)。
 - **DNS fallback 有噪音**：Clash 日志出现 `1.1.1.1:853 ... context canceled`，是 `fallback` 里的 DoT 拨号失败；当前不影响使用，暂不动。
 - **TUN 的例外**：`dl.google.com`（AUR 构建 Chrome 的下载源）直连更快更稳，TUN 下反而在长下载时 `TLS unexpected eof`。需要常开 TUN 的话，加 `DOMAIN-SUFFIX,dl.google.com,DIRECT`（见新笔记）；判断方法仍是 `getent hosts dl.google.com` 是否返回 `198.18.x.x`。
 - **订阅/节点信息不要入库**：`clash-verge.yaml` 里有节点地址和密码，笔记只记机制，不贴配置。
 
 ## 相关
 
-- [[00 索引]]
-- [[网络/VPN 与代理工具]]
-- [[网络/代理与 Shelly 新闻]]
-- [[网络/关闭 Clash 后终端断网]]
-- [[网络/TUN 模式导致 dl.google.com 下载失败]]
-- [[软件/Chrome 与 Wayland]]
-- [[日志/2026-11-19]]
-- [[日志/2026-11-24]]
+- [00 索引](../00%20索引.md)
+- [VPN 与代理工具](VPN%20与代理工具.md)
+- [代理与 Shelly 新闻](代理与%20Shelly%20新闻.md)
+- [关闭 Clash 后终端断网](关闭%20Clash%20后终端断网.md)
+- [TUN 模式导致 dl.google.com 下载失败](TUN%20模式导致%20dl.google.com%20下载失败.md)
+- [Chrome 与 Wayland](../软件/Chrome%20与%20Wayland.md)
+- [2026-11-19](../日志/2026-11-19.md)
+- [2026-11-24](../日志/2026-11-24.md)
 - session：`ses_e109a538cffeFu4eY0iVW3DxJu`（2026-11-19 TUN）、`ses_df228b7e2ffeJbzVPj4rsCYi59`（2026-11-24 dl.google.com 例外）
