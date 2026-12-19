@@ -32,7 +32,7 @@
 
 # 仓库内容介绍
 1. [许多笔记](许多笔记/somezhishi.md)，里面放着一些我认为适合公开的笔记，许多是AI写的。
-**但[human_written](许多笔记/human_written)是我手打的，觉得AI写的东西没劲可以优先看这些。
+**但[human_written](许多笔记/human_written)是我手打的**，觉得AI写的东西没劲可以优先看这些。
 
    其中 [myCachy_Manual](许多笔记/myCachy_Manual/README.md) 是我的 CachyOS + Hyprland 硬件/桌面/网络排障手册；电脑参数公开，凭据、校名、校园网地址不收录。
 
